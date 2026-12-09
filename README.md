@@ -10,7 +10,7 @@
 - **LIFESHUB · Desenvolvedor Sênior** no **Mormaii+ Saúde**: app Android e iOS em Kotlin Multiplatform + Compose Multiplatform com protocolo BLE próprio para pulseira e anel, publicado na App Store e no Google Play; backend em Kotlin/Javalin e infraestrutura na Azure com Terraform.
 - **SMARTGROWER · Arquiteto e Líder Técnico**: plataforma **Open SmartGrower** de manejo de irrigação (FAO-56), multi-tenant com sete marcas sobre uma única base em PHP 8.5; app SG Visitas em Flutter offline-first, publicado nas lojas; Virtual Station, API de climatologia com ~26 milhões de registros; e chatbot agrícola com Google Gemini.
 - **STUDIO1 · Arquiteto e Líder Técnico**: sistemas para governo federal e estadual, recursos hídricos, agro e pesquisa, como o SBMI (Ministério da Integração, login gov.br via Keycloak) e o SIMAH (monitoramento hidrológico da Bahia, com API pública e camadas geoespaciais).
-- **[LE POTI TECNOLOGIA](https://lepoti.tech) · Sócio-fundador**: produtos próprios como o Poti Clínicas e o Poti Clubes (React Native + pagamentos via Mercado Pago).
+- **[LE POTI TECNOLOGIA](https://lepoti.tech) · Sócio-fundador**: produtos próprios como o Poti Clínicas e o Poti Clubes.
 
 #### 🛠️ Stack
 
